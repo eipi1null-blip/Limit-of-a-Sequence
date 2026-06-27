@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rational Sequence Limit Applet</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="applet" aria-label="Rational sequence limit applet">
+      <section class="graph-wrap" aria-label="Sequence graph">
+        <canvas id="graph" width="1368" height="690"></canvas>
+      </section>
+
+      <section class="control-panel" aria-label="Controls">
+        <button id="newSequence" class="new-button" type="button">New sequence</button>
+
+        <div class="slider-block">
+          <input id="termCount" type="range" min="1" max="50" step="1" value="1" aria-label="Number of plotted terms">
+          <div class="slider-label">terms shown: <strong id="termCountValue">1</strong></div>
+        </div>
+
+        <div class="formula-area">
+          <div id="formula" class="formula" aria-live="polite"></div>
+          <div id="firstTerm" class="first-term" aria-live="polite"></div>
+          <div id="limitValue" class="limit-value" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
